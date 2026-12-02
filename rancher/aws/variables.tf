@@ -77,7 +77,7 @@ variable "rancher_version" {
 variable "rancher_helm_repository" {
   type        = string
   description = "The helm repository, where the Rancher helm chart is installed from"
-  default     = "https://releases.rancher.com/server-charts/latest"
+  default     = "https://charts.rancher.com/server-charts/prime"
 }
 
 # Required

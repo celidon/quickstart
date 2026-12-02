@@ -10,7 +10,7 @@ data "aws_ami" "sles" {
 
   filter {
     name   = "name"
-    values = ["suse-sles-15-sp3*"]
+    values = ["suse-sles-15-sp7*"]
   }
 
   filter {
@@ -34,7 +34,7 @@ data "aws_ami" "windows" {
   owners      = ["801119661308"] #Amazon
   filter {
     name   = "name"
-    values = ["Windows_Server-2019-English-Full-ContainersLatest-*"]
+    values = ["Windows_Server-2019-English-Full-Base-*"]
   }
 
   filter {
