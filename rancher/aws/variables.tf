@@ -41,37 +41,37 @@ variable "prefix" {
 variable "instance_type" {
   type        = string
   description = "Instance type used for all EC2 instances"
-  default     = "t3a.medium"
+  default     = "t3a.xlarge"
 }
 
 variable "windows_instance_type" {
   type        = string
   description = "Instance type used for all EC2 windows instances"
-  default     = "t3a.large"
+  default     = "t3a.xlarge"
 }
 
 variable "rancher_kubernetes_version" {
   type        = string
   description = "Kubernetes version to use for Rancher server cluster"
-  default     = "v1.24.14+k3s1"
+  default     = "v1.36.4+rke2r1"
 }
 
 variable "workload_kubernetes_version" {
   type        = string
   description = "Kubernetes version to use for managed workload cluster"
-  default     = "v1.24.14+rke2r1"
+  default     = "v1.36.4+rke2r1"
 }
 
 variable "cert_manager_version" {
   type        = string
   description = "Version of cert-manager to install alongside Rancher (format: 0.0.0)"
-  default     = "1.11.0"
+  default     = "1.21.0"
 }
 
 variable "rancher_version" {
   type        = string
   description = "Rancher server version (format: v0.0.0)"
-  default     = "2.7.9"
+  default     = "2.15.2"
 }
 
 variable "rancher_helm_repository" {
